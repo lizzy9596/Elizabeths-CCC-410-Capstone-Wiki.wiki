@@ -7,8 +7,8 @@ Corprate organizations create a massive amount of Ewaste, approximately 2.6 mill
 
 ## Scope: 
 * Partner with one company for a deep risk assement
-* Conduct a survey (google) of 30-50 organizations in vermont about there ewaste disposal practices, risk awareness, and security controls
-* Document partner company's complete e-waste lifecycle through observation or policy
+* Conduct a survey (google) of 10-30 organizations in vermont about there ewaste disposal practices, risk awareness, and security controls
+* Document partner company's complete e-waste lifecycle through observation and existing policy
 * Perform forensic anyalsis on a variety of decomissioned devices, like printers, servers, laptops or phones
 * Use survey data to benchmark partners practices
 * Develop threat models and risk assemment specific to partner company
