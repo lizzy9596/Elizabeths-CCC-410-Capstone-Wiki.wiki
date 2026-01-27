@@ -1,6 +1,6 @@
 # Corporate Ewaste Security Assessment
 ## Problem Statement: 
-Corprate organizations create a massive amount of Ewaste, approximately 2.6 million tons annually. This includes IT equipment, office electronics, personal company devices like computers or phones. This can pose a major risk to organizations if the confidential data hasn't been properly wiped or equipment discarded. Even devices like printers might have sensitive data.
+Corprate organizations create a massive amount of Ewaste, approximately 2.6 million tons annually. This includes IT equipment, office electronics, POS systems (Point of Sales), personal company devices like computers or phones. This can pose a major risk to organizations if the confidential data hasn't been properly wiped or equipment discarded. Even devices like printers might have sensitive data.
 
 ##Proposed Solution:
 
