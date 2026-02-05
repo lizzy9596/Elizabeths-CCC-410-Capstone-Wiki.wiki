@@ -7,11 +7,11 @@ My solution is to partner with a Vermont-based company to conduct a comprehensiv
 
 ## Scope: 
 * Partner with one company for a big assessment. Document the partner company's complete e-waste lifecycle through observation and existing policy
-* Perform forensic aanalysison a variety of decommissioned devices, like printers, servers, laptops, or phones
+* Perform forensic analysis on a variety of decommissioned devices, like printers, servers, laptops, or phones
 * Use survey data to benchmark ppartners'practices
 * Develop threat models and risk assessment specific to the partner company
 * Create a risk-based disposal framework
-* Produce a generalized framework using survey findings and observations
+* Produce a generalized framework using observations and research
 
 ## References
 
