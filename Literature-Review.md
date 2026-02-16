@@ -1,7 +1,7 @@
 ## Review of literature on Proper E-waste disposal:
 ### Related Work
 
-### References:
+
 ## References
 
 * Bobka, T. M. (n.d.). *Analysis of a Photocopier Hard Drive for Forensically Relevant Artifacts*. Marshall University Forensic Science Center.
