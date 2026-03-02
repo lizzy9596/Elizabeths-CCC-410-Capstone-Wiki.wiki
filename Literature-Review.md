@@ -6,7 +6,7 @@ A highly respected framework for ewaste disposal is the NIST guidlines for media
 
 1. **Bobka, T. M.** *Analysis of a Photocopier Hard Drive for Forensically Relevant Artifacts*. Marshall University Forensic Science Center, n.d.
 
-2. **Chandramouli, R., and E. Hibbard.** *NIST Special Publication 800-88, Revision 2: Guidelines for Media Sanitization*. National Institute of Standards and Technology, 2025.
+2. **Chandramouli, R., and E. Hibbard.** *NIST Special Publication 800-88, Revision 2: Guidelines for Media Sanitization*. National Institute of Standards and Technology, 2025. [[https://csrc.nist.gov/pubs/sp/800/88/r2/final]]
 
 3. **Data Center Dynamics.** “Morgan Stanley Names ITAD Vendor Behind Its Data Loss Incident.” *Data Center Dynamics*, 2021.
    [[www.datacenterdynamics.com/en/news/morgan-stanley-names-itad-vendor-behind-its-data-loss-incident/](http://www.datacenterdynamics.com/en/news/morgan-stanley-names-itad-vendor-behind-its-data-loss-incident/)](http://www.datacenterdynamics.com/en/news/morgan-stanley-names-itad-vendor-behind-its-data-loss-incident/)
