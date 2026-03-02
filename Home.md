@@ -7,6 +7,8 @@ A senior-level seminar during which students research, design and plan a technic
 
 [[ Literature Review ]]
 
+[[ Methodology ]]
+
 ## Alternate topic:
 
 [[ Topic 2 - Romance scam deepdive ]]
