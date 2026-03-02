@@ -1,6 +1,6 @@
 ## Review of literature on Proper E-waste disposal:
 ### Related Work
-The proper way to dispose of Ewaste depends on the organization and the data that is collected. There are laws around proper Ewaste disposal for organizations in Healthcare, finacial or schools. The universally respected standard for this is Nist SP 800 (2). Laws surrounding these disposal methods include: HIPPA for healthcare professionals and GLBA for financial institutions. While there has been research around ewaste, there are gaps in these findings into standarized, organization-wide disposal frameworks.
+The proper way to dispose of Ewaste depends on the organization and the data that is collected. There are laws around proper Ewaste disposal for organizations in Healthcare, finacial institutions or schools. The universally respected standard for this is Nist SP 800 (2). Laws surrounding these disposal methods include: HIPPA for healthcare professionals and GLBA for financial institutions. While there has been research around ewaste, there are gaps in these findings into standarized, organization-wide disposal frameworks.
 
 ## References
 
