@@ -24,6 +24,4 @@
 
 * U.S. Securities and Exchange Commission. (2022). *Morgan Stanley Smith Barney to Pay $35 Million for Extensive Failures to Safeguard Personal Information of Millions of Customers* (Press Release No. 2022-168).
 
-* Xue, M., & Xu, Z. (2017). Application of Life Cycle Assessment on Electronic Waste Management: A Review. *Environmental Management, 59*, 693–707.
-
-* Yang, H., & Zhang, S. (2024). Risk Management of E-Waste Disposal in China: A Life Cycle Perspective. *Sage Journals*.
+* Xue, M., & Xu, Z. (2017). Application of Life Cycle Assessment on Electronic Waste Management: A Review. *Environmental Management, 59*, 693–707.https://www.proquest.com/docview/1874628223?accountid=40345&sourcetype=Scholarly%20Journals
