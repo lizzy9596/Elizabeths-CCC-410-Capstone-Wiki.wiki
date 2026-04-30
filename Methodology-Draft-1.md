@@ -1,1 +1,4 @@
 ## Methodology and Example Drafts
+
+
+The first step in this project will be to identify and contact a Vermont-based company whose e-waste lifecycle can be studied in depth. I will conduct structured interviews and observational walkthroughs with IT and facilities staff to document the organization's processes for acquiring, managing, and disposing of electronic equipment. The goal of this phase is to map the full device lifecycle — from procurement through decommission — and flag any points where sensitive data could be exposed. I will also review any existing policies the company has around data destruction or device retirement to understand the current baseline.
